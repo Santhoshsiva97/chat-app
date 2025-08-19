@@ -15,6 +15,5 @@ const db = mongoose.connect(process.env.MONGO_URL, {
 
 const server = app.listen(process.env.PORT, () => {
     console.log(`Listing on port ${process.env.PORT}!`)
-    return "Hello";
 });
 
